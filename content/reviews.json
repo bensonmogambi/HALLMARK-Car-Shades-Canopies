@@ -1,0 +1,9 @@
+{
+  "_readme": "Add ONLY real reviews copied from your Google Business Profile (with the reviewer's first name as shown on Google). The rating and count must match Google exactly. While 'reviews' is empty, the reviews section and the AggregateRating schema are hidden.",
+  "googleReviewsUrl": "",
+  "rating": null,
+  "count": null,
+  "reviews": [],
+  "clientLogos": [],
+  "_clientLogosExample": [{ "name": "Client name (with permission)", "logo": "/images/clients/client.png" }]
+}

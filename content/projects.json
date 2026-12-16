@@ -1,0 +1,202 @@
+[
+  {
+    "_readme": "SAMPLE PROJECTS. Every entry below is placeholder content to show the layout. Replace with your real projects (real photos, sizes and dates) and set \"sample\": false, or delete entries you don't need. Never publish a client's name without their permission.",
+    "slug": "sample-6-car-cantilever-shade-kitengela",
+    "sample": true,
+    "title": "6-car green cantilever shade for a family home",
+    "type": "residential",
+    "location": "kitengela",
+    "locationName": "Kitengela",
+    "service": "cantilever-car-shades",
+    "cars": 6,
+    "size": "[PLACEHOLDER] e.g. 15 m × 5 m",
+    "materials": [
+      "UV-treated HDPE shade net (green)",
+      "Powder-coated steel frame",
+      "Concrete footings"
+    ],
+    "colour": "Green",
+    "installTime": "[PLACEHOLDER] e.g. 3 days",
+    "year": "[PLACEHOLDER]",
+    "summary": "A continuous cantilever shade along the boundary wall, keeping the driveway open for turning.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief: what the client needed, site challenges (wind, slope, existing paving) and how you solved them.",
+      "[PLACEHOLDER] Describe the result: how the shade is used, what the client said (only quote with permission)."
+    ],
+    "images": [
+      {
+        "src": "/images/real/car-house-canopy.jpg",
+        "alt": "Family car parked under a carport beside a house"
+      },
+      {
+        "src": "/images/real/mesh-net-sky.jpg",
+        "alt": "Close-up of shade net mesh against a blue sky"
+      }
+    ]
+  },
+  {
+    "slug": "sample-double-cantilever-office-park-nairobi",
+    "sample": true,
+    "title": "Double-cantilever carport for an office car park",
+    "type": "commercial",
+    "location": "nairobi",
+    "locationName": "Nairobi (Mombasa Road)",
+    "service": "multi-bay-carports",
+    "cars": 40,
+    "size": "[PLACEHOLDER]",
+    "materials": [
+      "UV-treated HDPE shade net (black)",
+      "Galvanised steel frame",
+      "Concrete footings"
+    ],
+    "colour": "Black",
+    "installTime": "[PLACEHOLDER]",
+    "year": "[PLACEHOLDER]",
+    "summary": "A central post line covering two facing rows of staff parking, installed in phases while the car park stayed open.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief, layout, phasing and result."
+    ],
+    "images": [
+      {
+        "src": "/images/real/covered-parking-towers.jpg",
+        "alt": "Rows of tensioned car park shades in front of tall office buildings"
+      },
+      {
+        "src": "/images/real/office-car-park.jpg",
+        "alt": "Large office car park full of cars on a sunny day"
+      }
+    ]
+  },
+  {
+    "slug": "sample-pyramid-car-shades-school-nakuru",
+    "sample": true,
+    "title": "Pyramid car shades for a school staff car park",
+    "type": "schools",
+    "location": "nakuru",
+    "locationName": "Nakuru",
+    "service": "pyramid-dome-car-shades",
+    "cars": 12,
+    "size": "[PLACEHOLDER]",
+    "materials": [
+      "UV-treated HDPE shade net (blue)",
+      "Powder-coated steel",
+      "Concrete footings"
+    ],
+    "colour": "Blue",
+    "installTime": "[PLACEHOLDER]",
+    "year": "[PLACEHOLDER]",
+    "summary": "A row of blue pyramid car shades matching the school's colours.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief and result."
+    ],
+    "images": [
+      {
+        "src": "/images/real/truck-metal-carport.jpg",
+        "alt": "Arched steel carport with a vehicle parked underneath"
+      },
+      {
+        "src": "/images/real/mesh-net-sky.jpg",
+        "alt": "Close-up of shade net mesh against a blue sky"
+      }
+    ]
+  },
+  {
+    "slug": "sample-cantilever-shades-hospital-kisumu",
+    "sample": true,
+    "title": "Cantilever car shades for a hospital visitors' car park",
+    "type": "hospitals",
+    "location": "kisumu",
+    "locationName": "Kisumu",
+    "service": "cantilever-car-shades",
+    "cars": 20,
+    "size": "[PLACEHOLDER]",
+    "materials": [
+      "UV-treated HDPE shade net (blue)",
+      "Galvanised steel",
+      "Concrete footings"
+    ],
+    "colour": "Blue",
+    "installTime": "[PLACEHOLDER]",
+    "year": "[PLACEHOLDER]",
+    "summary": "Cantilever shades with no front posts, so patients and ambulances move freely.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief and result."
+    ],
+    "images": [
+      {
+        "src": "/images/real/office-car-park.jpg",
+        "alt": "Large car park in front of a multi-storey building"
+      },
+      {
+        "src": "/images/real/suv-parking-shade.jpg",
+        "alt": "SUV parked under a steel car parking shade"
+      }
+    ]
+  },
+  {
+    "slug": "sample-shade-sails-church-mombasa",
+    "sample": true,
+    "title": "Layered shade sails for a church courtyard",
+    "type": "churches",
+    "location": "mombasa",
+    "locationName": "Mombasa",
+    "service": "shade-sails",
+    "cars": 0,
+    "size": "[PLACEHOLDER]",
+    "materials": [
+      "Shade-sail fabric (brick red & beige)",
+      "Galvanised steel posts",
+      "[PLACEHOLDER] fittings"
+    ],
+    "colour": "Brick red & beige",
+    "installTime": "[PLACEHOLDER]",
+    "year": "[PLACEHOLDER]",
+    "summary": "Overlapping triangular sails shading the courtyard used for overflow seating after services.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief and result."
+    ],
+    "images": [
+      {
+        "src": "/images/real/church-dar.jpg",
+        "alt": "East African church building with a bell tower under a blue sky"
+      },
+      {
+        "src": "/images/stock/shade-sails-tan.jpg",
+        "alt": "Tan shade sails casting cool shadows on a white wall"
+      }
+    ]
+  },
+  {
+    "slug": "sample-multi-bay-carport-mall-nairobi",
+    "sample": true,
+    "title": "Multi-bay carport for a shopping centre car park",
+    "type": "malls",
+    "location": "nairobi",
+    "locationName": "Nairobi",
+    "service": "multi-bay-carports",
+    "cars": 120,
+    "size": "[PLACEHOLDER]",
+    "materials": [
+      "UV-treated HDPE shade net (green)",
+      "Galvanised steel",
+      "Concrete footings"
+    ],
+    "colour": "Green",
+    "installTime": "[PLACEHOLDER]",
+    "year": "[PLACEHOLDER]",
+    "summary": "Long rows of double-cantilever carports with clear aisles for shopper traffic.",
+    "body": [
+      "[PLACEHOLDER] Describe the brief and result."
+    ],
+    "images": [
+      {
+        "src": "/images/real/parking-shade-structure.jpg",
+        "alt": "Beige tensioned car park shade over cabro-paved parking bays"
+      },
+      {
+        "src": "/images/real/covered-parking-towers.jpg",
+        "alt": "Rows of covered parking shades in a large commercial car park"
+      }
+    ]
+  }
+]

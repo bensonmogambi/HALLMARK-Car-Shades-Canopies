@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@theme {
+  /* Hallmark brand, one blended family: navy-slate neutrals (tinted toward the brand blue),
+     metallic blue from the sign roof, and a soft brass gold from the lettering. */
+  --color-ink: #0e1726;
+  --color-ink-soft: #2a3547;
+  --color-charcoal: #172133;
+  --color-muted: #5b6678;
+  --color-silver: #b7c0cd;
+  --color-mist: #f4f6fa;
+  --color-line: #e3e8f0;
+  --color-accent: #1f5fbf;
+  --color-accent-dark: #17478f;
+  --color-accent-bright: #5b9bf5;
+  --color-accent-tint: #eaf1fc;
+  --color-gold: #c9a55a;
+  --color-gold-dark: #8f6f2c;
+  --color-gold-light: #e9d4a3;
+  --color-wa: #16855a;
+  --color-wa-dark: #106a47;
+  --color-note: #fff4d6;
+
+  --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-[1.0625rem] leading-[1.7] text-ink antialiased;
+  }
+  p { text-wrap: pretty; }
+  /* Long words/URLs wrap instead of pushing the page sideways on small phones. */
+  body, dd, dt, li, p, h1, h2, h3 { overflow-wrap: break-word; }
+  html, body { overflow-x: clip; }
+  h1, h2, h3, h4 {
+    @apply font-display font-extrabold tracking-[-0.02em] text-ink;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+@utility section { @apply py-16 sm:py-24; }
+@utility eyebrow { @apply text-sm font-semibold uppercase tracking-[0.16em] text-accent; }
+@utility h2 { @apply text-[1.85rem] font-bold leading-tight sm:text-4xl lg:text-[2.75rem]; }
+@utility lead { @apply max-w-[62ch] text-lg leading-[1.75] text-muted sm:text-xl; }
+
+@utility btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-full px-7 py-3 text-base font-semibold whitespace-nowrap transition duration-200 active:scale-[0.98]; }
+@utility btn-primary { @apply btn bg-accent text-white shadow-[0_6px_20px_-6px_rgba(31,95,191,0.6)] hover:bg-accent-dark; }
+@utility btn-gold { @apply btn bg-gold text-ink hover:bg-[#d8bb7c]; }
+@utility btn-wa { @apply btn bg-wa text-white hover:bg-wa-dark; }
+@utility btn-dark { @apply btn bg-ink text-white hover:bg-ink-soft; }
+@utility btn-light { @apply btn bg-white text-ink hover:bg-mist; }
+@utility btn-outline { @apply btn border-2 border-ink/15 bg-white text-ink hover:border-ink/40; }
+@utility btn-ghost-light { @apply btn border-2 border-white/30 text-white hover:border-white/70 hover:bg-white/5; }
+
+@utility card { @apply rounded-3xl border border-white/80 bg-white shadow-float; }
+@utility field { @apply mt-1 block w-full min-h-12 rounded-xl border border-line bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30; }
+@utility label { @apply block text-sm font-semibold text-ink; }
+
+@layer components {
+  .rich p { @apply mb-5 max-w-[68ch] leading-[1.8] text-ink-soft; }
+  .rich a, .prose a { @apply font-medium text-accent underline underline-offset-2; }
+  .rich strong { @apply font-semibold text-ink; }
+}
+
+/* Long-form article styles (blog) */
+.prose { @apply max-w-none text-[1.0938rem] leading-[1.8] text-ink-soft; }
+.prose h2 { @apply mt-10 mb-3 text-2xl font-bold; }
+.prose h3 { @apply mt-8 mb-2 text-xl font-bold; }
+.prose p { @apply mb-6; }
+.prose ul { @apply mb-5 list-disc space-y-1 pl-6; }
+.prose ol { @apply mb-5 list-decimal space-y-1 pl-6; }
+.prose strong { @apply text-ink; }
+.prose table { @apply mb-6 block w-full overflow-x-auto border-collapse text-left text-base sm:table; }
+.prose th { @apply border-b-2 border-line bg-mist px-3 py-2 font-semibold text-ink; }
+.prose td { @apply border-b border-line px-3 py-2 align-top; }
+.prose code { @apply rounded bg-mist px-1 text-sm; }
+
+/* Scroll reveal: only hides content once JS has confirmed it can reveal it again. */
+/* Uses the separate `translate` property so it never fights the 3D tilt `transform`. */
+.js [data-reveal] {
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.45s ease;
+}
+.js [data-reveal].is-visible {
+  opacity: 1;
+  translate: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { opacity: 1; translate: none; transition: none; }
+}
+
+/* Before/after slider */
+.ba-range { -webkit-appearance: none; appearance: none; background: transparent; }
+.ba-range::-webkit-slider-thumb { -webkit-appearance: none; width: 44px; height: 44px; border-radius: 9999px; background: #fff; border: 3px solid var(--color-accent); cursor: ew-resize; }
+.ba-range::-moz-range-thumb { width: 40px; height: 40px; border-radius: 9999px; background: #fff; border: 3px solid var(--color-accent); cursor: ew-resize; }
+
+/* Brand cursor: drawn by the browser itself, so it follows the mouse instantly (no JavaScript).
+   Arrow everywhere; blue target with a gold centre over anything clickable. Mouse devices only. */
+@media (hover: hover) and (pointer: fine) {
+  html { cursor: url("/cursors/arrow.svg") 4 3, auto; }
+  html :is(a, button, summary, select, label, [role=button], input[type=range], input[type=file], .cursor-pointer) {
+    cursor: url("/cursors/pointer.svg") 16 16, pointer;
+  }
+  html :is(input:not([type=range]):not([type=file]):not([type=checkbox]):not([type=radio]), textarea) { cursor: text; }
+}
+
+/* ===================== 3D / floating depth ===================== */
+
+/* Elevation scale: layered shadows read as real depth */
+@utility shadow-float {
+  box-shadow:
+    0 1px 2px rgba(14, 23, 38, 0.06),
+    0 6px 12px -4px rgba(14, 23, 38, 0.08),
+    0 22px 44px -18px rgba(14, 23, 38, 0.28);
+}
+@utility shadow-float-lg {
+  box-shadow:
+    0 2px 4px rgba(14, 23, 38, 0.06),
+    0 14px 28px -8px rgba(14, 23, 38, 0.14),
+    0 44px 80px -28px rgba(14, 23, 38, 0.42);
+}
+
+/* The "surface" the boxes float above: a soft dot grid */
+@utility surface-dots {
+  background-color: var(--color-mist);
+  background-image: radial-gradient(rgba(31, 95, 191, 0.13) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Floating card: lifts on hover, with a blurred ground shadow underneath */
+.float {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px));
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.45s ease;
+}
+.float:hover, .float.is-tilting { will-change: transform; }
+.float::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -18px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(14, 23, 38, 0.32), transparent 70%);
+  filter: blur(6px);
+  z-index: -1;
+  opacity: 0.55;
+  transform: translateZ(-1px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+.float:hover { --lift: -8px; }
+.float:hover::after { opacity: 0.9; transform: translateZ(-1px) scale(0.92, 1.1); }
+.float.is-tilting { transition: transform 0.12s linear, box-shadow 0.45s ease; }
+
+/* Light glare that follows the mouse on tilted cards */
+.float[data-tilt]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, 0.22), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+.float[data-tilt].is-tilting::before { opacity: 1; }
+
+/* Gentle bobbing for hero badges */
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.bob { animation: bob 5s ease-in-out infinite; }
+.bob-delay { animation: bob 5s ease-in-out 1.6s infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .float, .float:hover { transform: none; }
+  .bob, .bob-delay { animation: none; }
+}

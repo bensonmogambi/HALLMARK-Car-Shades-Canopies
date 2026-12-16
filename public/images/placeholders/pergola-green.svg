@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdfe6"/><stop offset="1" stop-color="#f4f3ee"/></linearGradient>
+<pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9M0 0V9" stroke="#000" stroke-opacity=".14" stroke-width="1.4"/></pattern>
+<pattern id="cabro" width="44" height="22" patternUnits="userSpaceOnUse"><rect width="44" height="22" fill="#a39886"/><path d="M0 0H44M0 11H44M11 0V11M33 11V22" stroke="#857a69" stroke-width="2"/></pattern>
+<linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="1030" cy="128" r="58" fill="#f6d27a" opacity=".6"/>
+<path d="M0 560 Q 300 510 600 550 T 1200 540 V 600 H 0Z" fill="#b9c8b4" opacity=".55"/>
+
+<rect y="600" width="1200" height="200" fill="#d8d4c9"/>
+<g stroke="#c5c0b3" stroke-width="3"><line x1="-200" y1="800" x2="-80" y2="600"/><line x1="60" y1="800" x2="180" y2="600"/><line x1="320" y1="800" x2="440" y2="600"/><line x1="580" y1="800" x2="700" y2="600"/><line x1="840" y1="800" x2="960" y2="600"/><line x1="1100" y1="800" x2="1220" y2="600"/><line x1="1360" y1="800" x2="1480" y2="600"/></g>
+<rect x="221" y="290" width="18" height="310" fill="#2b2f2c"/><rect x="961" y="290" width="18" height="310" fill="#2b2f2c"/><polygon points="200,280 1000,280 1040,320 160,320" fill="#2f7a3e"/><polygon points="200,280 1000,280 1040,320 160,320" fill="url(#mesh)"/><rect x="180" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="250" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="320" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="390" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="460" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="530" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="600" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="670" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="740" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="810" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="880" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="950" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="1020" y="272" width="12" height="52" fill="#2b2f2c"/><rect x="150" y="318" width="900" height="12" fill="#2b2f2c"/><rect x="470" y="500" width="260" height="14" rx="4" fill="#7a5c3e"/><rect x="590" y="514" width="16" height="86" fill="#7a5c3e"/><circle cx="300" cy="560" r="40" fill="#5f8f52"/><circle cx="900" cy="560" r="46" fill="#5f8f52"/>
+<rect x="640" y="748" width="540" height="34" rx="6" fill="#fff" opacity=".75"/>
+<text x="910" y="771" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#555">PLACEHOLDER – replace with a real project photo</text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "_readme": "Price ranges for the Car Shade Cost Calculator. Fill in YOUR real prices in KSh (numbers only, no commas). While any value is null, the calculator still collects the visitor's spec and sends it on WhatsApp, but shows 'price on request' instead of a range.",
+  "currency": "KSh",
+
+  "designs": [
+    { "id": "cantilever", "name": "Cantilever", "description": "Posts at the back only. Usually the most economical.", "perCarMin": null, "perCarMax": null, "minCars": 1 },
+    { "id": "pyramid", "name": "Pyramid", "description": "Four corner posts, peaked roof.", "perCarMin": null, "perCarMax": null, "minCars": 1 },
+    { "id": "dome", "name": "Dome", "description": "Four corner posts, curved roof.", "perCarMin": null, "perCarMax": null, "minCars": 1 },
+    { "id": "double-cantilever", "name": "Double cantilever", "description": "Central posts, covers two rows. For larger car parks.", "perCarMin": null, "perCarMax": null, "minCars": 4 }
+  ],
+
+  "fabrics": [
+    { "id": "hdpe", "name": "HDPE shade net", "description": "UV-treated, breathable, cooler", "multiplier": 1 },
+    { "id": "pvc", "name": "PVC (waterproof)", "description": "Fully waterproof, deeper shade", "multiplier": null }
+  ],
+
+  "volumeDiscounts": [
+    { "minCars": 5, "multiplier": null },
+    { "minCars": 10, "multiplier": null },
+    { "minCars": 25, "multiplier": null }
+  ],
+
+  "counties": [
+    { "name": "Nairobi", "multiplier": 1 },
+    { "name": "Kiambu", "multiplier": null },
+    { "name": "Kajiado", "multiplier": null },
+    { "name": "Machakos", "multiplier": null },
+    { "name": "Nakuru", "multiplier": null },
+    { "name": "Mombasa", "multiplier": null },
+    { "name": "Kisumu", "multiplier": null },
+    { "name": "Uasin Gishu", "multiplier": null },
+    { "name": "Nyeri", "multiplier": null },
+    { "name": "Other Kenyan county", "multiplier": null },
+    { "name": "Outside Kenya (Uganda, Tanzania, Rwanda, South Sudan)", "multiplier": null }
+  ],
+
+  "roundTo": 1000,
+  "disclaimer": "Estimate only. Your final price is confirmed after a free site visit and depends on site conditions, access and exact measurements."
+}

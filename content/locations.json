@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "nairobi",
+    "name": "Nairobi",
+    "county": "Nairobi County",
+    "country": "Kenya",
+    "geo": { "lat": -1.2921, "lng": 36.8219 },
+    "metaTitle": "Car Parking Shades Nairobi – Cantilever, Pyramid & Carports",
+    "metaDescription": "Car parking shades in Nairobi for homes, apartments, offices and malls. Westlands, Karen, Kilimani, Runda, Embakasi and more. Free site visit, install in {{installTime}}.",
+    "h1": "Car Parking Shades in Nairobi",
+    "intro": [
+      "Nairobi is our home base. Our workshop is in [PLACEHOLDER: area], so we can usually visit your site within days and install most residential car shades in {{installTime}}.",
+      "We build car shades for standalone homes in Karen, Runda and Lavington, apartment blocks in Kilimani and South B, office parks along Mombasa Road and Westlands, and hospitals, schools and churches across the city."
+    ],
+    "localNote": {
+      "heading": "Car shades for Nairobi's sun, rain and hail",
+      "text": "Nairobi's altitude means strong UV even on cool days, plus heavy downpours and the occasional hailstorm in the long rains. We use UV-treated nets and correctly tensioned covers so your shade doesn't sag or pond water. In estates with management rules, we can match an approved colour and design and share drawings with your management committee."
+    },
+    "nearbyAreas": ["Westlands", "Karen", "Lavington", "Kilimani", "Runda", "Kileleshwa", "Langata", "South B & C", "Embakasi", "Kasarani", "Ruaka", "Syokimau", "Ruiru", "Kitengela", "Rongai"],
+    "featuredServices": ["cantilever-car-shades", "multi-bay-carports", "shade-sails", "repairs-maintenance"]
+  },
+  {
+    "slug": "mombasa",
+    "name": "Mombasa",
+    "county": "Mombasa County",
+    "country": "Kenya",
+    "geo": { "lat": -4.0435, "lng": 39.6682 },
+    "metaTitle": "Car Parking Shades Mombasa – Rust-Protected Coastal Car Shades",
+    "metaDescription": "Car parking shades in Mombasa built for salty, humid coastal air. Nyali, Bamburi, Mtwapa, Diani and Mombasa Island. Homes, hotels and businesses. Free quote.",
+    "h1": "Car Parking Shades in Mombasa and the Coast",
+    "intro": [
+      "On the coast, the sun is fierce all year and the salty, humid air attacks steel fast. Car shades in Mombasa need extra attention to rust protection, which is why we use galvanised or properly primed and powder-coated steel for every coastal job.",
+      "We install car shades, shade sails and pergolas for homes, apartments, hotels, resorts and businesses in Nyali, Bamburi, Shanzu, Mtwapa, Kilifi, Diani and Mombasa Island."
+    ],
+    "localNote": {
+      "heading": "Built for coastal conditions",
+      "text": "Salt air, high humidity and strong sea breezes are hard on outdoor structures. We pay extra attention to steel finish, use stainless or galvanised fittings where it matters, and tension nets firmly to handle the wind. Ask us about maintenance visits for hotels and resorts."
+    },
+    "nearbyAreas": ["Nyali", "Bamburi", "Shanzu", "Mtwapa", "Kilifi", "Diani", "Ukunda", "Likoni", "Changamwe", "Mombasa Island", "Malindi"],
+    "featuredServices": ["cantilever-car-shades", "shade-sails", "canopies-pergolas", "repairs-maintenance"],
+    "_note": "[PLACEHOLDER] if you have a coastal team or agent, say so in the intro."
+  },
+  {
+    "slug": "kisumu",
+    "name": "Kisumu",
+    "county": "Kisumu County",
+    "country": "Kenya",
+    "geo": { "lat": -0.0917, "lng": 34.768 },
+    "metaTitle": "Car Parking Shades Kisumu – Homes, Schools & Hospitals",
+    "metaDescription": "Car parking shades in Kisumu and western Kenya for homes, schools, hospitals and businesses. Milimani, Riat Hills, Mamboleo and more. Free site visit and quote.",
+    "h1": "Car Parking Shades in Kisumu",
+    "intro": [
+      "Kisumu's hot afternoons and heavy lakeside rains make covered parking a real need. We design car shades, carports and walkway canopies for homes, schools, hospitals, churches and businesses across Kisumu and western Kenya.",
+      "Our team travels from Nairobi for installations in Kisumu, Kakamega, Kisii and Bungoma. [PLACEHOLDER: confirm how you serve western Kenya, e.g. regular trips or a local agent.]"
+    ],
+    "localNote": {
+      "heading": "Shade and rain protection for the lake region",
+      "text": "With intense heat and some of the highest rainfall in Kenya, many Kisumu clients choose PVC covers over walkways and entrances and HDPE shade net over parking. We design the fall of each cover so rainwater drains away from doors and paths."
+    },
+    "nearbyAreas": ["Milimani", "Riat Hills", "Mamboleo", "Kondele", "Nyalenda", "Kibos", "Maseno", "Ahero", "Kakamega", "Siaya"],
+    "featuredServices": ["car-parking-shades", "multi-bay-carports", "canopies-pergolas", "tensile-structures"]
+  },
+  {
+    "slug": "nakuru",
+    "name": "Nakuru",
+    "county": "Nakuru County",
+    "country": "Kenya",
+    "geo": { "lat": -0.3031, "lng": 36.08 },
+    "metaTitle": "Car Parking Shades Nakuru – Car Shades, Carports & Shade Nets",
+    "metaDescription": "Car parking shades and carports in Nakuru, Naivasha and the Rift Valley. Homes, schools, churches and businesses. Shade nets for farms too. Free quote.",
+    "h1": "Car Parking Shades in Nakuru",
+    "intro": [
+      "Nakuru has grown fast into a city of new homes, schools and businesses, and covered parking is now an expected feature. We build cantilever and pyramid car shades for homes in Milimani, Section 58 and Lanet, and multi-bay carports for schools, churches and offices.",
+      "We also supply shade net to farms and nurseries across the Rift Valley, from Naivasha's flower growers to small vegetable nurseries."
+    ],
+    "localNote": {
+      "heading": "Built for Rift Valley winds and dust",
+      "text": "Open land around Nakuru and Naivasha means strong afternoon winds and dust. We set posts in deep concrete footings, tension nets firmly and recommend darker net colours that hide dust well."
+    },
+    "nearbyAreas": ["Milimani", "Section 58", "Lanet", "Free Area", "Kiamunyi", "Njoro", "Naivasha", "Gilgil", "Molo", "Rongai (Nakuru)"],
+    "featuredServices": ["cantilever-car-shades", "pyramid-dome-car-shades", "shade-nets", "privacy-screens"]
+  },
+  {
+    "slug": "kitengela",
+    "name": "Kitengela",
+    "county": "Kajiado County",
+    "country": "Kenya",
+    "geo": { "lat": -1.4727, "lng": 36.9586 },
+    "metaTitle": "Car Parking Shades Kitengela – Wind-Ready Home Car Shades",
+    "metaDescription": "Car parking shades in Kitengela, Athi River, Syokimau and Kajiado. Strong cantilever and pyramid car shades built for open, windy plots. Free site visit.",
+    "h1": "Car Parking Shades in Kitengela and Athi River",
+    "intro": [
+      "Kitengela, Athi River and Syokimau are full of new family homes on open plots, where the afternoon sun and strong winds are hard on cars. A car shade is one of the first upgrades many homeowners make after moving in.",
+      "We install cantilever, pyramid and dome car shades for homes and gated communities, plus carports for schools, churches, warehouses and businesses along the Namanga Road corridor."
+    ],
+    "localNote": {
+      "heading": "Car shades that handle the Kitengela wind",
+      "text": "The open plains around Kitengela get some of the strongest winds near Nairobi. Car shades here need heavier posts, deeper footings and firmly tensioned nets. We design for those conditions from the start, so your shade doesn't flap, tear or lean."
+    },
+    "nearbyAreas": ["Athi River", "Syokimau", "Mlolongo", "Kajiado", "Isinya", "Kitengela New Town", "Acacia", "Milimani (Kitengela)", "Namanga Road", "Kisaju"],
+    "featuredServices": ["cantilever-car-shades", "pyramid-dome-car-shades", "privacy-screens", "repairs-maintenance"]
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "_readme": "Business details used across the whole site (header, footer, schema, contact page, WhatsApp links). Replace every [PLACEHOLDER]. Keep name, address and phone EXACTLY the same as on your Google Business Profile (NAP consistency).",
+
+  "name": "Hallmark Car Shades & Canopies",
+  "shortName": "Hallmark Car Shades",
+  "tagline": "Home of trust and prosperity",
+  "description": "Nairobi-based designers, suppliers and installers of car parking shades, shade nets, shade sails, carports, canopies, pergolas and tensile structures across Kenya and East Africa.",
+
+  "phone": "+254712065100",
+  "phoneDisplay": "0712 065 100",
+  "whatsapp": "254712065100",
+  "email": "info@yourdomain.co.ke",
+  "emailNote": "[PLACEHOLDER] replace info@yourdomain.co.ke with your real email",
+
+  "address": {
+    "street": "[PLACEHOLDER] Building name / Road",
+    "locality": "[PLACEHOLDER] Area, e.g. Industrial Area",
+    "city": "Nairobi",
+    "region": "Nairobi County",
+    "postalCode": "[PLACEHOLDER]",
+    "country": "KE"
+  },
+  "geo": { "lat": -1.2921, "lng": 36.8219, "_note": "[PLACEHOLDER] set to your workshop's exact coordinates (right-click the pin in Google Maps)" },
+  "mapEmbedQuery": "Nairobi, Kenya",
+
+  "openingHours": [
+    { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:30" },
+    { "days": ["Saturday"], "opens": "09:00", "closes": "14:00" }
+  ],
+  "hoursDisplay": ["Mon – Fri: 8:00am – 5:30pm [PLACEHOLDER]", "Saturday: 9:00am – 2:00pm [PLACEHOLDER]", "Sunday & public holidays: WhatsApp only"],
+
+  "foundedYear": "[PLACEHOLDER]",
+  "installTime": "up to 5 days",
+  "warranty": "[PLACEHOLDER: e.g. X-year warranty on steelwork and X-year warranty on shade fabric]",
+
+  "stats": [
+    { "value": "[PLACEHOLDER]", "label": "Projects completed" },
+    { "value": "[PLACEHOLDER]", "label": "Counties served" },
+    { "value": "[PLACEHOLDER]", "label": "Years in business" },
+    { "value": "Up to 5 days", "label": "Typical install time" }
+  ],
+
+  "materialBadges": [
+    { "title": "UV-treated HDPE", "text": "Shade nets stabilised against Kenya's high UV levels so they don't go brittle in the sun." },
+    { "title": "Galvanised / powder-coated steel", "text": "Steel frames protected against rust, from the dry interior to the humid coast." },
+    { "title": "Designed for rain and wind", "text": "Correct tensioning, fall and footing depth for long rains and strong winds." }
+  ],
+
+  "colours": [
+    { "name": "Blue", "hex": "#1f5fa8" },
+    { "name": "Green", "hex": "#2f7a3e" },
+    { "name": "Black", "hex": "#1c1c1c" },
+    { "name": "Brick red", "hex": "#9c3b2a" },
+    { "name": "Beige", "hex": "#d6c49e" },
+    { "name": "Grey", "hex": "#7f8682" }
+  ],
+  "coloursNote": "[PLACEHOLDER] confirm which colours you keep in stock",
+
+  "servedCountries": ["Kenya", "Uganda", "Tanzania", "Rwanda", "South Sudan"],
+  "servedCounties": [
+    "Nairobi", "Mombasa", "Kwale", "Kilifi", "Tana River", "Lamu", "Taita-Taveta", "Garissa", "Wajir", "Mandera",
+    "Marsabit", "Isiolo", "Meru", "Tharaka-Nithi", "Embu", "Kitui", "Machakos", "Makueni", "Nyandarua", "Nyeri",
+    "Kirinyaga", "Murang'a", "Kiambu", "Turkana", "West Pokot", "Samburu", "Trans-Nzoia", "Uasin Gishu",
+    "Elgeyo-Marakwet", "Nandi", "Baringo", "Laikipia", "Nakuru", "Narok", "Kajiado", "Kericho", "Bomet",
+    "Kakamega", "Vihiga", "Bungoma", "Busia", "Siaya", "Kisumu", "Homa Bay", "Migori", "Kisii", "Nyamira"
+  ],
+  "servedCountiesNote": "[PLACEHOLDER] remove any county you do not actually serve",
+  "otherTowns": ["Eldoret", "Thika", "Naivasha", "Nyeri", "Machakos", "Ruiru", "Syokimau", "Kiambu"],
+
+  "social": {
+    "googleBusinessProfile": "",
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "youtube": "",
+    "linkedin": ""
+  },
+
+  "about": {
+    "story": [
+      "[PLACEHOLDER] Tell your story in 2–3 short paragraphs: when and why the business started, who founded it, and how it grew.",
+      "We design, fabricate and install car parking shades, carports and shade structures for homes, offices, schools, hospitals, churches and malls. Every structure is measured on site, fabricated in our own workshop and installed by our own team."
+    ],
+    "team": [
+      { "name": "[PLACEHOLDER] Name", "role": "Founder / Managing Director", "photo": "" },
+      { "name": "[PLACEHOLDER] Name", "role": "Head of Fabrication", "photo": "" },
+      { "name": "[PLACEHOLDER] Name", "role": "Site Installation Lead", "photo": "" }
+    ],
+    "certifications": [],
+    "certificationsNote": "List only certifications you genuinely hold, e.g. NCA registration category, KEBS, county business permit. Leave empty to hide the section."
+  }
+}

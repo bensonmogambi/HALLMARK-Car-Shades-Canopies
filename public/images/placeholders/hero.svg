@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdfe6"/><stop offset="1" stop-color="#f4f3ee"/></linearGradient>
+<pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9M0 0V9" stroke="#000" stroke-opacity=".14" stroke-width="1.4"/></pattern>
+<pattern id="cabro" width="44" height="22" patternUnits="userSpaceOnUse"><rect width="44" height="22" fill="#a39886"/><path d="M0 0H44M0 11H44M11 0V11M33 11V22" stroke="#857a69" stroke-width="2"/></pattern>
+<linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<circle cx="1430" cy="128" r="58" fill="#f6d27a" opacity=".6"/>
+<path d="M0 560 Q 400 510 800 550 T 1600 540 V 600 H 0Z" fill="#b9c8b4" opacity=".55"/>
+
+<rect y="600" width="1600" height="200" fill="#d8d4c9"/>
+<g stroke="#c5c0b3" stroke-width="3"><line x1="-200" y1="800" x2="-80" y2="600"/><line x1="60" y1="800" x2="180" y2="600"/><line x1="320" y1="800" x2="440" y2="600"/><line x1="580" y1="800" x2="700" y2="600"/><line x1="840" y1="800" x2="960" y2="600"/><line x1="1100" y1="800" x2="1220" y2="600"/><line x1="1360" y1="800" x2="1480" y2="600"/><line x1="1620" y1="800" x2="1740" y2="600"/></g>
+<rect x="152" y="285" width="16" height="315" fill="#2b2f2c"/><rect x="472" y="285" width="16" height="315" fill="#2b2f2c"/><rect x="792" y="285" width="16" height="315" fill="#2b2f2c"/><rect x="1112" y="285" width="16" height="315" fill="#2b2f2c"/><rect x="1432" y="285" width="16" height="315" fill="#2b2f2c"/><polygon points="20,340 800,265 1580,340 1580,372 800,298 20,372" fill="#1f5fa8"/><polygon points="20,340 800,265 1580,340 1580,372 800,298 20,372" fill="url(#mesh)"/><polyline points="20,372 800,298 1580,372" fill="none" stroke="#2b2f2c" stroke-width="6"/><g transform="translate(40 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#5b6470"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#5b6470"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g><g transform="translate(290 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#a33b32"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#a33b32"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g><g transform="translate(540 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#e8e8e6"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#e8e8e6"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g><g transform="translate(790 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#2d3d5c"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#2d3d5c"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g><g transform="translate(1040 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#8c8f91"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#8c8f91"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g><g transform="translate(1290 531.8) scale(0.92)">
+<ellipse cx="115" cy="86" rx="125" ry="9" fill="#000" opacity=".15"/>
+<rect x="0" y="30" width="230" height="42" rx="15" fill="#3c3f3e"/>
+<path d="M38 32 Q60 -2 102 0 H150 Q182 2 204 32Z" fill="#3c3f3e"/>
+<path d="M62 29 Q78 8 102 7 H118 V29Z M126 7 H147 Q170 9 186 29 H126Z" fill="#d6e6ee" opacity=".9"/>
+<circle cx="55" cy="72" r="18" fill="#1d1f1e"/><circle cx="175" cy="72" r="18" fill="#1d1f1e"/>
+<circle cx="55" cy="72" r="7" fill="#9a9e9b"/><circle cx="175" cy="72" r="7" fill="#9a9e9b"/></g>
+<rect x="1040" y="748" width="540" height="34" rx="6" fill="#fff" opacity=".75"/>
+<text x="1310" y="771" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#555">PLACEHOLDER – hero photo or video of a finished car park shade</text>
+</svg>

@@ -1,0 +1,50 @@
+[
+  {
+    "q": "Which car shade is the cheapest?",
+    "a": "A cantilever car shade with UV-treated HDPE shade net is usually the most economical option per car. It needs posts only at the back and less steel than pyramid, dome or multi-bay designs. Use our [car shade price calculator](/car-shade-prices) to compare designs."
+  },
+  {
+    "q": "How much does a car shade cost per car?",
+    "a": "The price per car depends on the design, the number of cars, the cover (shade net or PVC), the site and the distance from Nairobi. Bigger projects cost less per car. Our [price calculator](/car-shade-prices) gives an estimated range in KSh, and we confirm a fixed quote after a free site visit. [PLACEHOLDER: add a 'from KSh X per car' figure once your prices are set.]"
+  },
+  {
+    "q": "How long does installation take?",
+    "a": "Most residential and small commercial car shades are fabricated and installed in {{installTime}} after the deposit and final measurements. Large multi-bay projects get a schedule agreed during the site visit."
+  },
+  {
+    "q": "Shade net vs PVC: which is better?",
+    "a": "UV-treated HDPE shade net blocks most UV rays, lets hot air escape so cars stay cooler, and costs less. Light rain passes through. PVC is fully waterproof and gives deeper shade, but holds more heat and costs more. For home car parking, most people choose shade net. For walkways, entrances and drop-off points where you need to stay dry, choose PVC."
+  },
+  {
+    "q": "What colours are available?",
+    "a": "Common colours include green, blue, black, brick red, beige and grey. You can preview colours on our [car parking shades page](/car-parking-shades). Darker colours hide dust better; lighter colours reflect more heat. [PLACEHOLDER: confirm the colours you stock.]"
+  },
+  {
+    "q": "Do you install outside Nairobi?",
+    "a": "Yes. We install across Kenya, including Mombasa, Kisumu, Nakuru, Eldoret, Thika, Kiambu, Naivasha, Nyeri, Machakos, Kitengela, Ruiru and Syokimau. Transport and accommodation for distant sites are included in your quote."
+  },
+  {
+    "q": "Do you install outside Kenya?",
+    "a": "Yes, we take projects in Uganda, Tanzania, Rwanda and South Sudan. Send us your location, drawings or photos on WhatsApp and we will advise on logistics and timelines. [PLACEHOLDER: confirm countries and any minimum project size.]"
+  },
+  {
+    "q": "Do you repair or replace old nets?",
+    "a": "Yes. We re-net faded or torn car shades, re-tension sagging covers and treat rusted steel, including shades installed by other companies. See [repairs and re-netting](/repairs-maintenance)."
+  },
+  {
+    "q": "What warranty do you offer?",
+    "a": "{{warranty}}"
+  },
+  {
+    "q": "Is the site visit really free?",
+    "a": "[PLACEHOLDER: confirm. e.g. Site visits within Nairobi and nearby towns are free. For sites further away, we may charge a visit fee that is deducted from your project if you go ahead.]"
+  },
+  {
+    "q": "How do I pay?",
+    "a": "[PLACEHOLDER: describe your payment terms, e.g. deposit before fabrication and balance on completion; M-Pesa, bank transfer and cheque accepted.]"
+  },
+  {
+    "q": "Can I just buy shade net without installation?",
+    "a": "Yes. We sell UV-treated HDPE shade net by the metre and by the roll, retail and wholesale. See [shade nets](/shade-nets)."
+  }
+]

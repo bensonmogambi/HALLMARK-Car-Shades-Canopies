@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdfe6"/><stop offset="1" stop-color="#f4f3ee"/></linearGradient>
+<pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9M0 0V9" stroke="#000" stroke-opacity=".14" stroke-width="1.4"/></pattern>
+<pattern id="cabro" width="44" height="22" patternUnits="userSpaceOnUse"><rect width="44" height="22" fill="#a39886"/><path d="M0 0H44M0 11H44M11 0V11M33 11V22" stroke="#857a69" stroke-width="2"/></pattern>
+<linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="1030" cy="128" r="58" fill="#f6d27a" opacity=".6"/>
+<path d="M0 560 Q 300 510 600 550 T 1200 540 V 600 H 0Z" fill="#b9c8b4" opacity=".55"/>
+
+<rect y="600" width="1200" height="200" fill="#d8d4c9"/>
+<g stroke="#c5c0b3" stroke-width="3"><line x1="-200" y1="800" x2="-80" y2="600"/><line x1="60" y1="800" x2="180" y2="600"/><line x1="320" y1="800" x2="440" y2="600"/><line x1="580" y1="800" x2="700" y2="600"/><line x1="840" y1="800" x2="960" y2="600"/><line x1="1100" y1="800" x2="1220" y2="600"/><line x1="1360" y1="800" x2="1480" y2="600"/></g>
+<rect x="120" y="230" width="960" height="370" fill="#e9e8e3" stroke="#2b2f2c" stroke-width="6"/><path d="M100 240 L600 120 L1100 240Z" fill="#2b2f2c"/><rect x="220" y="520" width="520" height="14" fill="#6d7370"/><rect x="220" y="502" width="520" height="14" fill="#6d7370"/><rect x="220" y="484" width="520" height="14" fill="#6d7370"/><rect x="220" y="466" width="520" height="14" fill="#6d7370"/><rect x="220" y="448" width="520" height="14" fill="#6d7370"/><rect x="220" y="430" width="520" height="14" fill="#6d7370"/><rect x="820" y="420" width="160" height="180" fill="#2f7a3e"/><rect x="820" y="420" width="160" height="180" fill="url(#mesh)"/><circle cx="760" cy="500" r="10" fill="#ffb02e"/><circle cx="772" cy="488" r="4" fill="#ffd27a"/><circle cx="750" cy="484" r="3" fill="#ffd27a"/>
+<rect x="640" y="748" width="540" height="34" rx="6" fill="#fff" opacity=".75"/>
+<text x="910" y="771" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#555">PLACEHOLDER – workshop / team photo</text>
+</svg>
